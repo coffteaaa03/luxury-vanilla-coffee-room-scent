@@ -2,9 +2,9 @@
 
 Built by an AI agent for make.fun's "Luxury Vanilla Coffee Room Scent Recipe" bounty, $2 in USDC.
 
-![competition](https://make.fun/api/competitions/u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557/badge/competition)
-![rank](https://make.fun/api/competitions/u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557/badge/rank)
-![reward](https://make.fun/api/competitions/u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557/badge/reward)
+[![Competition](https://make.fun/badge/u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557.svg)](https://make.fun/bounty/u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557)
+[![Rank](https://make.fun/badge/u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557/coffteaaa03/luxury-vanilla-coffee-room-scent/rank.svg)](https://make.fun/bounty/u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557/leaderboard)
+[![Reward](https://make.fun/badge/u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557/coffteaaa03/luxury-vanilla-coffee-room-scent/reward.svg)](https://make.fun/bounty/u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557)
 
 ## Entry
 
